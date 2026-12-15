@@ -1,3 +1,4 @@
+# GitHub Actions deployment - configured via WorkBuddy
 name: 每日股票分析
 
 on:
