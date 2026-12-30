@@ -1,0 +1,11 @@
+name: Schedule Probe (temp)
+on:
+  schedule:
+    - cron: '56 15 * * *'
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Confirm scheduled trigger works
+        run: echo "SCHEDULE_TRIGGER_OK $(date -u)"
